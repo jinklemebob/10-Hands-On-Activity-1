@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmLoginAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginAccount.Designer.cs">
+      <DependentUpon>frmLoginAccount.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmPurchaseDiscountedItem.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -54,6 +60,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmLoginAccount.resx">
+      <DependentUpon>frmLoginAccount.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmPurchaseDiscountedItem.resx">
       <DependentUpon>frmPurchaseDiscountedItem.cs</DependentUpon>
     </EmbeddedResource>

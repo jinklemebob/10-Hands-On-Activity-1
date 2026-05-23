@@ -110,5 +110,17 @@ namespace CashierApplication
             label7.Visible = true;
             label7.Text = "Change: " + change.ToString();
         }
+
+        private void logoutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            frmLoginAccount loginAccount = new frmLoginAccount();
+            loginAccount.ShowDialog();
+        }
+
+        private void exitApplicationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
     }
 }
